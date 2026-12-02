@@ -16,13 +16,13 @@ let package = Package(
         // ビルド手順は Tools/ADFSwiftRuntimeHelper/README.md を参照。
         .binaryTarget(
             name: "ADFSwiftRuntimeHelper",
-            url: "https://github.com/glossom-dev/Adfurikun-SPM-Core/releases/download/4.5.1-alpha.1/ADFSwiftRuntimeHelper.xcframework.zip",
+            url: "https://github.com/glossom-dev/Adfurikun-SPM-Core/releases/download/4.5.1/ADFSwiftRuntimeHelper.xcframework.zip",
             checksum: "6787cc6179668b924300190f010451488a60139682a47ee327bace5ac9506586"
         ),
         .binaryTarget(
             name: "ADFMovieReward",
-            url: "https://github.com/glossom-dev/Adfurikun-SPM-Core/releases/download/4.5.1-alpha.1/ADFMovieReward.xcframework.zip",
-            checksum: "b1e322b22ca5e135362e97e918952468f132a15a4ce5aa0ab15fd6b9d421abda"
+            url: "https://github.com/glossom-dev/Adfurikun-SPM-Core/releases/download/4.5.1/ADFMovieReward.xcframework.zip",
+            checksum: "38cd2241d8869275be87b8ed56fa86ddc4c3752ecf108b859067824f1c8b0e0d"
         ),
         .target(
             name: "AdfurikunSDKTarget",
